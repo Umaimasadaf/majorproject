@@ -1,4 +1,4 @@
-# Bitcoin Volatility Prediction Using Statistical Models and Deep Learning
+# Volatility Prediction Using Statistical Models and Deep Learning
 
 ## Overview
 
