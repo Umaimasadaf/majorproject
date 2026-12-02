@@ -146,4 +146,4 @@ The project is associated with a research publication in the *International Jour
 - **Pages:** 252–255
 
 **Published Research Paper:**  
-[Read the research paper (PDF)](https://www.ijert.org/research/volatility-prediction
+[https://www.ijert.org/research/volatility-prediction](https://www.ijert.org/research/volatility-prediction-IJERTV11IS050187.pdf)
