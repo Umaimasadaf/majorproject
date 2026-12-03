@@ -7,6 +7,12 @@ This project focuses on forecasting Bitcoin (BTC-USD) market volatility using hi
 The project investigates traditional statistical approaches, including ARCH and GARCH-family models, alongside recurrent neural network architectures such as Long Short-Term Memory (LSTM) and Bidirectional LSTM.
 
 The primary objective is to evaluate different forecasting approaches using quantitative performance metrics and identify an effective model for volatility prediction.
+**Published Research Paper:**  
+[https://www.ijert.org/research/volatility-prediction](https://www.ijert.org/research/volatility-prediction-IJERTV11IS050187.pdf)
+
+**Summary of Bachelor-Thesis:**
+https://drive.google.com/file/d/1PMzwRz2pWuPNfTWJltTaT9Laqw91tsg2/view?usp=drive_link
+
 
 ## Objectives
 
@@ -145,5 +151,3 @@ The project is associated with a research publication in the *International Jour
 - **Paper ID:** IJERTV11IS050187
 - **Pages:** 252–255
 
-**Published Research Paper:**  
-[https://www.ijert.org/research/volatility-prediction](https://www.ijert.org/research/volatility-prediction-IJERTV11IS050187.pdf)
